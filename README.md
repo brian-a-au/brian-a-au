@@ -64,6 +64,16 @@ Shows who created, changed, deleted, exported or shared components in your CJA o
 #### [Claude Code Skills for Adobe](https://github.com/brian-a-au/bau-claude-skills)
 Claude Code skills for AA and CJA. You ask Claude for a task in plain words, e.g., "document report suite X and grade it", and Claude runs the right tools above. The collection also explains AA and CJA concepts and walks you through API setup. You can install it as a Claude Code plugin.
 
+## Side Projects
+
+#### [Ada Query: Analyst at Law](https://github.com/brian-a-au/ada-query-analyst-at-law)
+[![Release](https://img.shields.io/github/v/release/brian-a-au/ada-query-analyst-at-law?label=Release)](https://github.com/brian-a-au/ada-query-analyst-at-law/releases/latest)
+[![Play in your browser](https://img.shields.io/badge/Play-in%20your%20browser-2ea44f)](https://brian-a-au.github.io/ada-query-analyst-at-law/)
+
+<a href="https://brian-a-au.github.io/ada-query-analyst-at-law/"><img src="https://repository-images.githubusercontent.com/1487365346/aa7dd142-b29c-4cb2-b501-1986910daf6f" width="600" alt="Ada Query: Analyst at Law. Click to play in your browser."></a>
+
+A courtroom comedy game about data, product management and blame. You play Ada Query, the only data analyst at a startup. You win each case when you show that a bad number came from the data and not from a person, e.g., from a renamed event. The game has 24 cases over four seasons. It runs in the browser on a desktop or a phone, with nothing to install.
+
 ## Community
 
 - 🔍 [Experience League Community Activity](https://experienceleaguecommunities.adobe.com/search/activity/topics?userid=355505)
