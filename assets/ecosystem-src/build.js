@@ -19,7 +19,7 @@ async function loadFont() {
   }
   throw new Error("No Latin Excalifont subset found");
 }
-const W = 1220, H = 720;
+const W = 1200, H = 720;
 
 const THEMES = {
   light: {
@@ -117,15 +117,15 @@ function build(themeName) {
 
   // Row of tools that call Adobe. Two Analytics tools on the left, three CJA tools on the right.
   const top = 226, bh = 88, bw = 196;
-  const X = { aaHealth: 20, aaSdr: 236, cjaSdr: 552, cjaHealth: 768, audit: 1004 };
+  const X = { aaHealth: 20, aaSdr: 236, cjaSdr: 552, cjaHealth: 768, audit: 984 };
   const mid = (k) => X[k] + bw / 2;
   const C = (mid("aaSdr") + mid("cjaSdr")) / 2; // centre of the SDR lane
 
   // Adobe APIs
   box(60, 88, 350, 56, T.api);
   text("Adobe Analytics API", 235, 124, 22, T.ink, "center", 320);
-  box(640, 88, 500, 56, T.api);
-  text("Customer Journey Analytics API", 890, 124, 22, T.ink, "center", 470);
+  box(616, 88, 500, 56, T.api);
+  text("Customer Journey Analytics API", 866, 124, 22, T.ink, "center", 470);
 
   // Lane tags
   text("monitor", 26, 214, 17, T.mon[0], "left");
@@ -140,9 +140,9 @@ function build(themeName) {
 
   arrow(150, 146, mid("aaHealth"), 222, T.ink, -6);
   arrow(320, 146, mid("aaSdr"), 222, T.ink, 6);
-  arrow(700, 146, mid("cjaSdr"), 222, T.ink, -6);
-  arrow(880, 146, mid("cjaHealth"), 222, T.ink, -3);
-  arrow(1070, 146, mid("audit"), 222, T.ink, 6);
+  arrow(690, 146, mid("cjaSdr"), 222, T.ink, -6);
+  arrow(866, 146, mid("cjaHealth"), 222, T.ink, 0);
+  arrow(1042, 146, mid("audit"), 222, T.ink, 6);
 
   // Monitor outputs
   for (const k of ["aaHealth", "cjaHealth"]) {
