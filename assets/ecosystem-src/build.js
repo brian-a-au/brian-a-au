@@ -19,7 +19,7 @@ async function loadFont() {
   }
   throw new Error("No Latin Excalifont subset found");
 }
-const W = 1000, H = 720;
+const W = 1200, H = 720;
 
 const THEMES = {
   light: {
@@ -115,60 +115,68 @@ function build(themeName) {
   text("how my tools fit together", 36, 52, 32, T.ink, "left");
   text("all read-only and open source", W - 36, 50, 18, T.soft, "right");
 
+  // Row of tools that call Adobe. Two Analytics tools on the left, three CJA tools on the right.
+  const top = 226, bh = 88, bw = 196;
+  const X = { aaHealth: 20, aaSdr: 236, cjaSdr: 552, cjaHealth: 768, audit: 984 };
+  const mid = (k) => X[k] + bw / 2;
+  const C = (mid("aaSdr") + mid("cjaSdr")) / 2; // centre of the SDR lane
+
   // Adobe APIs
   box(60, 88, 350, 56, T.api);
   text("Adobe Analytics API", 235, 124, 22, T.ink, "center", 320);
-  box(590, 88, 350, 56, T.api);
-  text("Customer Journey Analytics API", 765, 124, 22, T.ink, "center", 320);
+  box(616, 88, 500, 56, T.api);
+  text("Customer Journey Analytics API", 866, 124, 22, T.ink, "center", 470);
 
   // Lane tags
   text("monitor", 26, 214, 17, T.mon[0], "left");
-  text("monitor", 974, 214, 17, T.mon[0], "right");
-  text("document", 500, 214, 17, T.doc[0], "center");
+  text("monitor", (mid("cjaHealth") + mid("audit")) / 2, 214, 17, T.mon[0], "center");
+  text("document", C, 214, 17, T.doc[0], "center");
 
-  // Row of tools that call Adobe
-  const top = 226, bh = 88, bw = 196;
-  tool(20, top, bw, bh, "aa-health-duckdb", "is data still flowing?", T.mon);
-  tool(256, top, bw, bh, "aa_auto_sdr", "document a report suite", T.doc);
-  tool(548, top, bw, bh, "cja_auto_sdr", "document a data view", T.doc);
-  tool(784, top, bw, bh, "cja-audit-log-monitor", "who changed what?", T.mon);
+  tool(X.aaHealth, top, bw, bh, "aa-health-duckdb", "is data still flowing?", T.mon);
+  tool(X.aaSdr, top, bw, bh, "aa_auto_sdr", "document a report suite", T.doc);
+  tool(X.cjaSdr, top, bw, bh, "cja_auto_sdr", "document a data view", T.doc);
+  tool(X.cjaHealth, top, bw, bh, "cja-health-duckdb", "is data still flowing?", T.mon);
+  tool(X.audit, top, bw, bh, "cja-audit-log-monitor", "who changed what?", T.mon);
 
-  arrow(150, 146, 118, 222, T.ink, -6);
-  arrow(320, 146, 354, 222, T.ink, 6);
-  arrow(680, 146, 646, 222, T.ink, -6);
-  arrow(850, 146, 882, 222, T.ink, 6);
+  arrow(150, 146, mid("aaHealth"), 222, T.ink, -6);
+  arrow(320, 146, mid("aaSdr"), 222, T.ink, 6);
+  arrow(690, 146, mid("cjaSdr"), 222, T.ink, -6);
+  arrow(866, 146, mid("cjaHealth"), 222, T.ink, 0);
+  arrow(1042, 146, mid("audit"), 222, T.ink, 6);
 
   // Monitor outputs
-  arrow(118, 318, 118, 372, T.mon[0]);
-  text("HTML report", 118, 400, 19, T.ink);
-  text("and daily alerts", 118, 424, 19, T.ink);
-  arrow(882, 318, 882, 372, T.mon[0]);
-  text("alerts to", 882, 400, 19, T.ink);
-  text("Slack or a webhook", 882, 424, 19, T.ink);
+  for (const k of ["aaHealth", "cjaHealth"]) {
+    arrow(mid(k), 318, mid(k), 372, T.mon[0]);
+    text("HTML report", mid(k), 400, 19, T.ink);
+    text("and daily alerts", mid(k), 424, 19, T.ink);
+  }
+  arrow(mid("audit"), 318, mid("audit"), 372, T.mon[0]);
+  text("alerts to", mid("audit"), 400, 19, T.ink);
+  text("Slack or a webhook", mid("audit"), 424, 19, T.ink);
 
   // Snapshots
-  emit(gen.ellipse(500, 400, 250, 66, {
+  emit(gen.ellipse(C, 400, 250, 66, {
     ...base(), stroke: T.snap[0], fill: T.snap[1], fillStyle: "hachure", disableMultiStrokeFill: true, hachureGap: 8, fillWeight: 1.2,
   }), T.fillOpacity);
-  text("SDR snapshots", 500, 398, 22, T.ink);
-  text("(JSON files)", 500, 420, 16, T.soft);
-  arrow(354, 318, 410, 372, T.doc[0], 4);
-  arrow(646, 318, 590, 372, T.doc[0], -4);
+  text("SDR snapshots", C, 398, 22, T.ink);
+  text("(JSON files)", C, 420, 16, T.soft);
+  arrow(mid("aaSdr"), 318, C - 90, 372, T.doc[0], 4);
+  arrow(mid("cjaSdr"), 318, C + 90, 372, T.doc[0], -4);
 
   // Assess
-  text("assess", 268, 546, 17, T.assess[0], "right");
-  tool(282, 486, bw, bh, "sdr-grader", "a report card", T.assess);
-  tool(522, 486, bw, bh, "sdr-visualizer", "a catalog to browse", T.assess);
-  arrow(452, 434, 392, 482, T.snap[0], -4);
-  arrow(548, 434, 608, 482, T.snap[0], 4);
+  text("assess", C - 224, 546, 17, T.assess[0], "right");
+  tool(C - 218, 486, bw, bh, "sdr-grader", "a report card", T.assess);
+  tool(C + 22, 486, bw, bh, "sdr-visualizer", "a catalog to browse", T.assess);
+  arrow(C - 48, 434, C - 108, 482, T.snap[0], -4);
+  arrow(C + 48, 434, C + 108, 482, T.snap[0], 4);
 
   // Claude Code skills band
   box(20, 616, W - 40, 82, T.skills, { strokeLineDash: [9, 7], hachureGap: 9 });
-  text("Claude Code skills", 500, 652, 25, T.ink);
-  text("ask in plain words, and Claude runs any of these tools for you", 500, 682, 18, T.soft);
+  text("Claude Code skills", W / 2, 652, 25, T.ink);
+  text("ask in plain words, and Claude runs any of these tools for you", W / 2, 682, 18, T.soft);
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" ` +
-    `aria-label="How the tools fit together: the Adobe Analytics and CJA APIs feed aa_auto_sdr, cja_auto_sdr, aa-health-duckdb and cja-audit-log-monitor. ` +
+    `aria-label="How the tools fit together: the Adobe Analytics API feeds aa-health-duckdb and aa_auto_sdr, and the CJA API feeds cja_auto_sdr, cja-health-duckdb and cja-audit-log-monitor. ` +
     `The SDR tools write snapshots that sdr-grader and sdr-visualizer read. Claude Code skills run all of them.">` +
     `<defs>${[...defs].map(([i, d]) => `<path id="g${i}" d="${d}"/>`).join("")}</defs>` +
     `<rect width="${W}" height="${H}" fill="${T.bg}"/>` + out.join("") + `</svg>\n`;

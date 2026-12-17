@@ -10,7 +10,7 @@ For over a decade, I've led data analytics, data engineering and data science wo
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/ecosystem-dark.svg">
-  <img src="assets/ecosystem-light.svg" width="100%" alt="How my tools fit together. The Adobe Analytics API feeds aa-health-duckdb, which checks whether data is still flowing, and aa_auto_sdr, which documents a report suite. The Customer Journey Analytics API feeds cja_auto_sdr, which documents a data view, and cja-audit-log-monitor, which shows who changed what. The two SDR tools write JSON snapshots that sdr-grader turns into a report card and sdr-visualizer turns into a catalog to browse. Claude Code skills run any of these tools from a plain request.">
+  <img src="assets/ecosystem-light.svg" width="100%" alt="How my tools fit together. The Adobe Analytics API feeds aa-health-duckdb, which checks whether data is still flowing, and aa_auto_sdr, which documents a report suite. The Customer Journey Analytics API feeds cja_auto_sdr, which documents a data view, cja-health-duckdb, which checks whether data is still flowing, and cja-audit-log-monitor, which shows who changed what. The two SDR tools write JSON snapshots that sdr-grader turns into a report card and sdr-visualizer turns into a catalog to browse. Claude Code skills run any of these tools from a plain request.">
 </picture>
 
 | You want to... | Use |
@@ -20,6 +20,7 @@ For over a decade, I've led data analytics, data engineering and data science wo
 | Grade an implementation, or fail a CI check when the grade drops | [SDR Grader](https://github.com/brian-a-au/sdr-grader) |
 | Browse an implementation, or see what changed between two snapshots | [SDR Visualizer](https://github.com/brian-a-au/sdr-visualizer) |
 | Find out if report suite data stopped, dropped or spiked | [AA Health DuckDB](https://github.com/brian-a-au/aa-health-duckdb) |
+| Find out if the data of a CJA data view stopped, dropped or spiked | [CJA Health DuckDB](https://github.com/brian-a-au/cja-health-duckdb) |
 | Find out who deleted, exported or shared something in Customer Journey Analytics (CJA) | [CJA Audit Log Monitor](https://github.com/brian-a-au/cja-audit-log-monitor) |
 | Do any of these by asking Claude in plain words | [Claude Code Skills for Adobe](https://github.com/brian-a-au/bau-claude-skills) |
 
@@ -53,6 +54,11 @@ Turns an SDR snapshot into one HTML file that you can search and browse offline,
 [![PyPI](https://img.shields.io/pypi/v/aa-health-duckdb?label=PyPI)](https://pypi.org/project/aa-health-duckdb/)
 
 Checks whether your Adobe Analytics data is still flowing. It flags drops, spikes and values that fall to zero for every custom event, eVar and prop, keeps every run in a DuckDB file, and writes an HTML report you can open offline. It is an open source alternative to Adobe's "Analytics Health Dashboard" Excel workbook.
+
+#### [CJA Health DuckDB](https://github.com/brian-a-au/cja-health-duckdb)
+[![PyPI](https://img.shields.io/pypi/v/cja-health-duckdb?label=PyPI)](https://pypi.org/project/cja-health-duckdb/)
+
+Checks whether your CJA data is still flowing. It does for a data view what AA Health DuckDB does for a report suite. It flags drops, spikes and values that fall to zero for every dimension and metric, keeps every run in a DuckDB file, and writes an HTML report you can open offline.
 
 #### [CJA Audit Log Monitor](https://github.com/brian-a-au/cja-audit-log-monitor)
 [![PyPI](https://img.shields.io/pypi/v/cja-audit-log-monitor?label=PyPI)](https://pypi.org/project/cja-audit-log-monitor/)
