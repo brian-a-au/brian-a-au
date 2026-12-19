@@ -73,7 +73,7 @@ Claude Code skills for AA and CJA. You ask Claude for a task in plain words, e.g
 ## Side Projects
 
 #### [SDR Wrapped](https://github.com/brian-a-au/sdr-wrapped)
-[![Version](https://img.shields.io/github/v/tag/brian-a-au/sdr-wrapped?label=Version)](https://github.com/brian-a-au/sdr-wrapped/blob/main/CHANGELOG.md)
+[![Release](https://img.shields.io/github/v/release/brian-a-au/sdr-wrapped?label=Release)](https://github.com/brian-a-au/sdr-wrapped/releases/latest)
 [![Open in your browser](https://img.shields.io/badge/Open-in%20your%20browser-2ea44f)](https://brian-a-au.github.io/sdr-wrapped/)
 
 <a href="https://brian-a-au.github.io/sdr-wrapped/"><img src="https://repository-images.githubusercontent.com/1502311399/c3e46692-c531-4fd0-b23b-92d9a01acdb4" width="400" alt="SDR Wrapped. Click to open it in your browser."></a>
