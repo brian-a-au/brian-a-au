@@ -72,6 +72,14 @@ Claude Code skills for AA and CJA. You ask Claude for a task in plain words, e.g
 
 ## Side Projects
 
+#### [SDR Wrapped](https://github.com/brian-a-au/sdr-wrapped)
+[![Release](https://img.shields.io/github/v/release/brian-a-au/sdr-wrapped?label=Release)](https://github.com/brian-a-au/sdr-wrapped/releases/latest)
+[![Open in your browser](https://img.shields.io/badge/Open-in%20your%20browser-2ea44f)](https://brian-a-au.github.io/sdr-wrapped/)
+
+<a href="https://brian-a-au.github.io/sdr-wrapped/"><img src="https://repository-images.githubusercontent.com/1502311399/c3e46692-c531-4fd0-b23b-92d9a01acdb4" width="400" alt="SDR Wrapped. Click to open it in your browser."></a>
+
+Makes shareable "year in review" cards from the SDR snapshots you save for AA or CJA, e.g., your busiest month or how much your grade went up. You get up to eight square cards and a summary card, as PNG files or in one zip file. It reads the output of cja_auto_sdr, aa_auto_sdr and sdr-grader. Your files are read in your browser tab and are never uploaded.
+
 #### [Ada Query: Analyst at Law](https://github.com/brian-a-au/ada-query-analyst-at-law)
 [![Release](https://img.shields.io/github/v/release/brian-a-au/ada-query-analyst-at-law?label=Release)](https://github.com/brian-a-au/ada-query-analyst-at-law/releases/latest)
 [![Play in your browser](https://img.shields.io/badge/Play-in%20your%20browser-2ea44f)](https://brian-a-au.github.io/ada-query-analyst-at-law/)
