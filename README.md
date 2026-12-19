@@ -15,8 +15,8 @@ For over a decade, I've led data analytics, data engineering and data science wo
 
 | You want to... | Use |
 |---|---|
-| Document a Customer Journey Analytics (CJA) data view | [CJA Auto SDR](https://github.com/brian-a-au/cja_auto_sdr) |
 | Document an Adobe Analytics (AA) report suite | [AA Auto SDR](https://github.com/brian-a-au/aa_auto_sdr) |
+| Document a Customer Journey Analytics (CJA) data view | [CJA Auto SDR](https://github.com/brian-a-au/cja_auto_sdr) |
 | Grade an implementation, or fail a CI check when the grade drops | [SDR Grader](https://github.com/brian-a-au/sdr-grader) |
 | Browse an implementation, or see what changed between two snapshots | [SDR Visualizer](https://github.com/brian-a-au/sdr-visualizer) |
 | Find out if report suite data stopped, dropped or spiked | [AA Health DuckDB](https://github.com/brian-a-au/aa-health-duckdb) |
@@ -26,15 +26,15 @@ For over a decade, I've led data analytics, data engineering and data science wo
 
 ### Document
 
-#### [CJA Auto SDR](https://github.com/brian-a-au/cja_auto_sdr)
-[![PyPI](https://img.shields.io/pypi/v/cja-auto-sdr?label=PyPI)](https://pypi.org/project/cja-auto-sdr/)
-
-Documents your CJA data views as a Solution Design Reference (SDR) in Excel, CSV, JSON, HTML or Markdown. Use it to keep a current record of every dimension and metric, to compare snapshots over time, or to review governance across your whole org.
-
 #### [AA Auto SDR](https://github.com/brian-a-au/aa_auto_sdr)
 [![PyPI](https://img.shields.io/pypi/v/aa-auto-sdr?label=PyPI)](https://pypi.org/project/aa-auto-sdr/)
 
-Documents your Adobe Analytics report suites as an SDR, including eVars, props, events, segments, calculated metrics and classifications. Use it to audit an implementation, to track changes between snapshots, or to post a diff as a comment on a GitHub pull request.
+Documents your Adobe Analytics report suites as a Solution Design Reference (SDR), including eVars, props, events, segments, calculated metrics and classifications. Use it to audit an implementation, to track changes between snapshots, or to post a diff as a comment on a GitHub pull request.
+
+#### [CJA Auto SDR](https://github.com/brian-a-au/cja_auto_sdr)
+[![PyPI](https://img.shields.io/pypi/v/cja-auto-sdr?label=PyPI)](https://pypi.org/project/cja-auto-sdr/)
+
+Documents your CJA data views as an SDR in Excel, CSV, JSON, HTML or Markdown. Use it to keep a current record of every dimension and metric, to compare snapshots over time, or to review governance across your whole org.
 
 ### Assess
 
