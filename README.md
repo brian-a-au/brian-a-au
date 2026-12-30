@@ -78,15 +78,15 @@ Claude Code skills for AA and CJA. You ask Claude for a task in plain words, e.g
 
 <a href="https://brian-a-au.github.io/sdr-wrapped/"><img src="https://repository-images.githubusercontent.com/1502311399/c3e46692-c531-4fd0-b23b-92d9a01acdb4" width="400" alt="SDR Wrapped. Click to open it in your browser."></a>
 
-Makes shareable "year in review" cards from the SDR snapshots you save for AA or CJA, e.g., your busiest month or how much your grade went up. You get up to eight square cards and a summary card, as PNG files or in one zip file. It reads the output of cja_auto_sdr, aa_auto_sdr and sdr-grader. Your files are read in your browser tab and are never uploaded.
+Makes shareable "year in review" cards from the SDR snapshots you save for AA or CJA, e.g., your busiest month or how much your grade went up. You get up to fourteen cards and a summary card, as PNG files or in one zip file. The cards are square, or tall for a phone story. It reads the output of cja_auto_sdr, aa_auto_sdr and sdr-grader. Your files are read in your browser tab and are never uploaded.
 
 #### [Ada Query: Analyst at Law](https://github.com/brian-a-au/ada-query-analyst-at-law)
 [![Release](https://img.shields.io/github/v/release/brian-a-au/ada-query-analyst-at-law?label=Release)](https://github.com/brian-a-au/ada-query-analyst-at-law/releases/latest)
 [![Play in your browser](https://img.shields.io/badge/Play-in%20your%20browser-2ea44f)](https://brian-a-au.github.io/ada-query-analyst-at-law/)
 
-<a href="https://brian-a-au.github.io/ada-query-analyst-at-law/"><img src="https://repository-images.githubusercontent.com/1487365346/aa7dd142-b29c-4cb2-b501-1986910daf6f" width="400" alt="Ada Query: Analyst at Law. Click to play in your browser."></a>
+<a href="https://brian-a-au.github.io/ada-query-analyst-at-law/"><img src="https://raw.githubusercontent.com/brian-a-au/ada-query-analyst-at-law/main/public/og.jpg" width="400" alt="Ada Query: Analyst at Law. Click to play in your browser."></a>
 
-A courtroom comedy game about data, product management and blame. You play Ada Query, the only data analyst at a startup. You win each case when you show that a bad number came from the data and not from a person, e.g., from a renamed event. The game has 24 cases over four seasons. It runs in the browser on a desktop or a phone, with nothing to install.
+A courtroom comedy game about data, product management and blame. You play Ada Query, the only data analyst at a startup. You win each case when you show that a bad number came from the data and not from a person, e.g., from a renamed event. The game has 36 cases over six seasons. The main story is 24 cases over four seasons. When you finish it, you unlock Series C, about who gets the credit for a sale, and Series D, about AI agents that nobody told the full story. There is also a short daily game, the Monday Slide Review, where you look for the misleading part of a slide. It runs in the browser on a desktop or a phone, with nothing to install.
 
 ## Community
 
